@@ -1,0 +1,1 @@
+ChatGPT Codex designed the kitchen ticket interface and wrote the implementation, tests and documentation. Automated local checks cover date and field validation, per-chef counts and pasted chat parsing. The forecast comes from Open-Meteo. No chat messages are sent to the API.
